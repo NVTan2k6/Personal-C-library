@@ -1,0 +1,8 @@
+executable:
+	NULL
+include:
+    "D:/C++ libraries/SDL3_image/include"
+lib:
+	"D:/C++ libraries/SDL3_image/lib"
+link:
+	SDL3_image

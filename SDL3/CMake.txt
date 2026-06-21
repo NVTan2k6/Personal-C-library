@@ -1,0 +1,9 @@
+ver 3.4.6, updated 29/5/2026
+executable:
+	NULL
+include:
+    "D:/ImGUI/include"
+lib:
+	"D:/C++ libraries/SDL3/lib"
+link:
+	SDL3
