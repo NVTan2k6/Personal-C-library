@@ -1,12 +1,13 @@
 executable:
-	"D:/C++ libraries/ImGUI/imgui.cpp"
-	"D:/C++ libraries/ImGUI/imgui_draw.cpp"
-	"D:/C++ libraries/ImGUI/imgui_tables.cpp"
-	"D:/C++ libraries/ImGUI/imgui_widgets.cpp"
-	"D:/C++ libraries/ImGUI/backends/SDL3_Renderer/imgui_impl_sdl3.cpp"
-	"D:/C++ libraries/ImGUI/backends/SDL3_Renderer/imgui_impl_sdlrenderer3.cpp"
+	"D:/Personal-C-library/ImGUI/imgui.cpp"
+	"D:/Personal-C-library/ImGUI/imgui_draw.cpp"
+	"D:/Personal-C-library/ImGUI/imgui_tables.cpp"
+	"D:/Personal-C-library/ImGUI/imgui_widgets.cpp"
+	"D:/Personal-C-library/ImGUI/backends/imgui_impl_sdl3.cpp"
+	"D:/Personal-C-library/ImGUI/backends/imgui_impl_sdlrenderer3.cpp"
+	"D:/Personal-C-library/ImGUI/backends/imgui_impl_sdlgpu3.cpp"
 include:
-    "D:/C++ libraries/ImGUI/include"
+	"D:/Personal-C-library/ImGUI/include"
 lib:
 	NULL
 link:
